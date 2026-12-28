@@ -1,0 +1,34 @@
+# Generated standalone preview and local tooling
+/Legacy-Atlas-offline.html
+node_modules/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.zip
+*.tmp
+.DS_Store
+.vscode/
+.idea/
+
+# Local configuration and credentials
+.env
+.env.*
+.vercel/
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.local
+
+# Keep imports, exports and personal research out of the demo
+*.ged
+*.gedcom
+*.gedz
+legacy-family-archive*.json
+imports/
+exports/
+private/
+documents/
