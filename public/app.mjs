@@ -1,3 +1,5 @@
+import {caseFile} from './local.mjs';
+import {study} from './study.mjs';
 import {birthClaims,birthLabel,timelineEvents,archiveData,comparison} from './review.mjs';
 import {sample,records,initials,generations,parseGedcom} from './data.mjs';
 const $=id=>document.getElementById(id), el=(tag,cls,txt)=>{let n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n};
@@ -16,6 +18,13 @@ function openRecord(r){
  if(r.confidence==='birth year disputed')b.append(el('p',null,'The two records give different birth years. Neither year has been accepted.'));
  if(r.translation)b.append(el('h3',null,'English translation'),el('p',null,r.translation));b.append(el('p','chip','This is an illustrative record, not a verified historical document.'));$('modalBody').replaceChildren(b);$('modal').showModal()}
 function recordCard(r){let b=makeButton('record-card','',()=>openRecord(r));let t=el('span','record-thumb','▤');let d=el('span');d.append(el('b',null,r.title),el('small',null,r.year+' · '+r.kind+' · '+r.confidence));b.append(t,d);return b}
+
+function showStudy(){
+  if(imported || selected!=='p4') return;
+  const p=person(selected);
+  const evidence=caseFile(p,birthClaims(p,imported),sources,imported);
+  if(evidence) study($('study'),evidence,id=>openRecord(record(id)),el,makeButton);
+}
 function renderProfile(){
  const p=person(selected);if(!p)return;
  const out=$('profile');out.replaceChildren();
@@ -23,6 +32,7 @@ function renderProfile(){
  let tabs=el('nav','detail-tabs');for(const [t,label] of [['story','Story'],['family','Family'],['sources','Sources'],['notes','Notes']]){let n=makeButton(t===detailTab?'active':'',label,()=>{detailTab=t;renderProfile()});n.setAttribute('aria-current',t===detailTab?'page':'false');tabs.append(n)}out.append(tabs);
  const claims=birthClaims(p,imported);
  if(claims.length && (detailTab==='story'||detailTab==='sources')) {
+   if(caseFile(p,claims,sources,imported)) out.append(makeButton('study-open','Read evidence notes  ↗', showStudy));
    out.append(comparison(claims,record,openRecord,el,makeButton));
  }
  if(detailTab==='story'){

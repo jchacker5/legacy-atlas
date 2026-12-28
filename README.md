@@ -12,11 +12,11 @@ Build a richer picture of where you come from. Explore an interactive ancestry w
 
 ## Try it locally
 
-Use Node.js 24 and its bundled npm. The build and Node tests use built-in modules only. No install step, account, API key or remote service is required.
+Use [Bun](https://bun.sh/) 1.4.4 or newer. The build and tests use built-in modules only. No dependency install, account, API key or remote service is required.
 
 ```sh
-npm run build
-npm test
+bun run build
+bun run test
 ```
 
 Open `Legacy-Atlas-offline.html` in a browser and select **Explore the family atlas**. The generated file stays outside version control. The modular version in `public/` also works on a local static server with that folder as its root.
@@ -49,9 +49,9 @@ The app can read a small subset of GEDCOM locally, up to 1,000,000 bytes and 500
 
 ## Development and checks
 
-- `npm run build` regenerates the checked-in fictional projection and builds the single-file preview. Review any change to `public/conflicts.mjs` alongside the source records.
-- `npm test` rebuilds only the offline preview, then checks the projection against the contract, the atlas data, navigation and comparison handlers. The preview tests use a small simulated DOM.
-- `npm run test:browser` is optional. It needs a separately installed Playwright module and compatible Chromium. The script accepts an existing executable via `CHROMIUM_PATH`. It intercepts the fictional test host locally and rejects requests to other hosts. Check both desktop and mobile layouts, then verify focus and JSON downloads by hand.
+- `bun run build` regenerates the checked-in fictional projection and builds the single-file preview. Review any change to `public/conflicts.mjs` alongside the source records.
+- `bun run test` rebuilds only the offline preview, then checks the projection against the contract, the atlas data, navigation and comparison handlers. The preview tests use a small simulated DOM.
+- `bun run test:browser` is optional. It needs a separately installed Playwright module and compatible Chromium. The script accepts an existing executable via `CHROMIUM_PATH`. It intercepts the fictional test host locally and rejects requests to other hosts. Check both desktop and mobile layouts, then verify focus and JSON downloads by hand.
 
 See [the source inventory](PROVENANCE.md) for the origin and scope of each file.
 
@@ -59,7 +59,7 @@ See [the source inventory](PROVENANCE.md) for the origin and scope of each file.
 
 We welcome contributions from designers, genealogists, local-AI researchers and developers. Help improve accessibility, family-graph exploration, GEDCOM interoperability, and private, evidence-grounded local model support. Start with a focused issue or pull request; see [CONTRIBUTING.md](CONTRIBUTING.md) for the test workflow and sample-data rules.
 
-The current release runs locally with no model or API required. Browser-native and MLX model integration are research targets, not implemented or verified features of this release.
+The core runs locally without any model or API. The experimental **evidence notes** dialog for the fictional Arthur Vale case can explicitly invoke an already available local Chrome Prompt API model to suggest relevant citations. It never receives imported family data, downloads a model, saves model output or accepts disputed facts. When a model is unavailable, the deterministic evidence notes work offline. Real model inference has not yet been verified; MLX is a research target, not included.
 
 ## License
 

@@ -1,0 +1,54 @@
+#study{--pine:#18352e;--bronze:#876036;--edge:#d7cebb;width:min(1000px,95vw);max-width:none;max-height:94dvh;padding:0;border:0;border-radius:9px;color:var(--pine);background:#fbfaf5;overscroll-behavior:contain}
+#study::backdrop{background:#142f29df}
+#study :focus-visible,.study-open:focus-visible{outline:3px solid #b47632;outline-offset:2px}
+.study-open,.ls-run{border-radius:5px;padding:12px 16px;font-size:14px;font-weight:600;color:white;background:#234b3f;min-height:44px}
+.study-open{margin:0 0 14px;width:100%}
+.ls-head,.ls-rail,.ls-strip,.ls-topics,.ls-actions,.ls-links{display:flex;align-items:center;gap:12px}
+.ls-head,.ls-rail,.ls-strip{justify-content:space-between}
+.ls-head{padding:16px 4%;background:var(--pine);color:#f7ead3}
+.ls-logo{font:28px var(--serif);letter-spacing:-1.3px}
+.ls-label{text-transform:uppercase;font-size:10px;line-height:1.5;letter-spacing:1.6px;font-weight:650;color:var(--bronze)}
+.ls-head .ls-label{margin-right:auto;padding-left:18px;border-left:1px solid #7f917f;color:#dfc69b}
+.ls-close,.ls-cancel{min-height:42px;border:1px solid #8e9d8c;border-radius:5px;padding:8px 14px;font-size:13px}
+.ls-close:hover,.ls-run:hover,.study-open:hover{background:#356152}
+.ls-body{display:grid;grid-template-columns:1fr 1fr}
+.ls-left,.ls-right{padding:clamp(22px,3vw,42px);min-width:0}
+.ls-right{background:radial-gradient(#93836330 .65px,transparent .9px) 0 0/12px 12px,#eee9db;border-left:1px solid var(--edge)}
+#study .ls-title{font:normal clamp(44px,5vw,64px)/1 var(--serif);letter-spacing:-.055em;margin:10px 0 20px}
+.ls-topics{gap:4px;padding:4px;border:1px solid #d4d9ca;background:#edf0e7;border-radius:7px}
+.ls-tab{flex:1;min-height:42px;font-size:13px;padding:5px;border-radius:4px}
+.ls-tab[aria-pressed=true]{background:var(--pine);color:white}
+.ls-tab[aria-pressed=false]:hover,.ls-cancel:hover{background:#dde3d6}
+.ls-brief{padding:28px 0 19px;min-height:217px}
+.ls-question,.ls-railTitle{font:normal 28px/1.12 var(--serif);letter-spacing:-.7px;margin:10px 0}
+#study .ls-note{color:#344a40;font-size:16px;line-height:1.55;margin:9px 0}
+.ls-links{flex-wrap:wrap;gap:0 16px}
+.ls-link{font-weight:600;color:#255345;font-size:13px;padding:8px 0;min-height:40px;text-align:left;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#87a091}
+.ls-link:hover{color:#7a492a}
+.ls-tools{border-top:1px solid var(--edge);padding-top:21px}
+.ls-toolTitle{margin:0;font:normal 22px/1.2 var(--serif)}
+#study .ls-caption,#study .ls-explainer,#study .ls-notice,#study .ls-warning{font-size:13px;line-height:1.55;margin:7px 0 13px;color:#48584e}
+#study .ls-notice,#study .ls-warning{margin:10px 0 0;font-weight:600}
+#study .ls-warning{color:#7b4b21}
+.ls-status .ls-link{margin-right:14px}
+.ls-railTitle{margin:0;font-size:32px}
+.ls-flag{padding:6px 11px;font-size:12px;letter-spacing:.2px;border-radius:30px;color:#78431b;background:#f6e2bc;border:1px solid #d6b685;font-weight:600}
+.ls-card{border:1px solid #d3c8b4;background:#fffdf6;padding:17px 22px 10px;margin:17px 0 0;box-shadow:0 3px 6px #5d49260a,0 3px 0 -1px #f9f6f0,0 4px 0 -1px #d7cebb;border-radius:3px}
+.ls-strip{border-bottom:1px solid #dfd6c3;padding-bottom:11px}
+.ls-year{font-size:12px;color:#5e695f}
+.ls-date{display:block;font:normal 43px/1 var(--serif);letter-spacing:-1.7px;margin:14px 0 8px}
+.ls-quote{font:italic 19px/1.35 var(--serif);margin:0 0 5px;color:#3c4539}
+@media(max-width:760px){
+ #study{width:100vw;max-height:100dvh;border-radius:0}
+ .ls-head{padding:11px 18px;position:sticky;top:0;z-index:1}
+ .ls-head .ls-label{display:none}
+ .ls-logo{font-size:24px}.ls-close{font-size:12px}
+ .ls-body{display:block}.ls-right{border:0;border-top:1px solid var(--edge)}
+ .ls-left,.ls-right{padding:24px 20px}.ls-brief{min-height:0;padding:23px 0 15px}
+ .ls-tab{font-size:12px;padding:4px 1px}.ls-card{padding:15px 16px 10px}.ls-strip{gap:6px}
+ .ls-strip .ls-label{letter-spacing:.9px}.ls-question{font-size:25px}
+ .ls-railTitle{font-size:29px}.ls-label{letter-spacing:1.2px}
+}
+
+.ls-left,.ls-right{overflow-wrap:anywhere}
+@media(max-width:360px){.ls-left,.ls-right{padding:18px 12px}.ls-tab{font-size:11px}.ls-head{padding:10px 12px}}

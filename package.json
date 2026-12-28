@@ -1,14 +1,16 @@
 {
-  "name": "legacy-ai-atlas",
+  "name": "legacy-atlas",
   "version": "0.1.0",
-  "description": "Explore a fictional family tree and compare conflicting source records offline.",
+  "description": "Offline-first family history explorer with interactive ancestry maps and evidence comparison.",
   "private": true,
   "license": "MIT",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "bun": ">=1.4.4"
+  },
   "scripts": {
-    "build": "node evidence/atlas-fixture.mjs && node preview.mjs",
-    "pretest": "node preview.mjs",
-    "test": "node --test evidence/contract.test.mjs tests/data.test.mjs tests/review.test.mjs tests/preview.test.mjs",
-    "test:browser": "node tests/browser.cjs"
-  }
+    "build": "bun evidence/atlas-fixture.mjs && bun preview.mjs",
+    "test": "bun preview.mjs && bun test evidence/contract.test.mjs tests/data.test.mjs tests/review.test.mjs tests/preview.test.mjs tests/local.test.mjs",
+    "test:browser": "bun tests/browser.cjs"
+  },
+  "packageManager": "bun@1.4.4"
 }

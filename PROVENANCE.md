@@ -10,6 +10,7 @@ The starting point was the fictional Atlas v2 demo. All five static file digests
 | `public/app.mjs` | Atlas v2 browser interface with evidence comparison, timeline, search, import and export changes. |
 | `public/data.mjs` | Atlas v2 fictional people and records with revised directory and register excerpts for one deliberately disputed date. |
 | `public/review.mjs` | Local evidence review functions for the demo. |
+| `public/local.mjs`, `public/study.mjs`, `public/study.css`, `tests/local.test.mjs` | Experimental opt-in local Chrome evidence-notes adapter and tests using only the fictional sample. No model weights or remote provider. |
 | `public/conflicts.mjs` | Generated from the two fictional records by the fixture build. The two digests identify the invented text. |
 | `evidence/contract.mjs`, `evidence/contract.test.mjs` | Unchanged code and tests from the separate fictional evidence contract prototype. |
 | `evidence/atlas-fixture.mjs` | Local build adapter from the evidence comparison revision. Only the demonstration projection goes to the browser. |
