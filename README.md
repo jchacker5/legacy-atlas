@@ -2,6 +2,10 @@
 
 Explore four generations of a fictional family. The atlas includes 15 people, 17 illustrative records and 27 dated events. A research example shows how to preserve competing claims about the same person.
 
+![Animated walkthrough of Legacy.ai Atlas using fictional records](docs/atlas-demo.gif)
+
+*Actual desktop browser captures from the fictional sample: archive landing, source comparison, ancestry wheel, ribbons, timeline, records, places and summary.*
+
 ## Try it locally
 
 Use Node.js 24 and its bundled npm. The build and Node tests use built-in modules only. No install step, account, API key or remote service is required.
@@ -30,6 +34,12 @@ The app can read a small subset of GEDCOM locally, up to 1,000,000 bytes and 500
 - `npm run test:browser` is optional. It needs a separately installed Playwright module and compatible Chromium. The script accepts an existing executable via `CHROMIUM_PATH`. It intercepts the fictional test host locally and rejects requests to other hosts. Check both desktop and mobile layouts, then verify focus and JSON downloads by hand.
 
 See [the source inventory](PROVENANCE.md) for the origin and scope of each file.
+
+## Contribute
+
+We welcome contributions from designers, genealogists, local-AI researchers and developers. Help improve accessibility, family-graph exploration, GEDCOM interoperability, and private, evidence-grounded local model support. Start with a focused issue or pull request; see [CONTRIBUTING.md](CONTRIBUTING.md) for the test workflow and sample-data rules.
+
+The current release runs locally with no model or API required. Browser-native and MLX model integration are research targets, not implemented or verified features of this release.
 
 ## License
 
