@@ -1,10 +1,14 @@
-# Legacy.ai Atlas
+# Legacy Atlas
 
-Explore four generations of a fictional family. The atlas includes 15 people, 17 illustrative records and 27 dated events. A research example shows how to preserve competing claims about the same person.
+**A family history explorer that keeps the story, the sources, and your privacy together.**
 
-![Animated walkthrough of Legacy.ai Atlas using fictional records](docs/atlas-demo.gif)
+Build a richer picture of where you come from. Explore an interactive ancestry wheel, trace generations, discover dated records, and compare conflicting evidence without automatically deciding which source is true. Everything in the demo runs locally with no account or API key.
 
-*Actual desktop browser captures from the fictional sample: archive landing, source comparison, ancestry wheel, ribbons, timeline, records, places and summary.*
+[Get started](#try-it-locally) · [Explore the screenshots](#a-look-inside) · [Contribute](CONTRIBUTING.md) · [MIT License](LICENSE)
+
+![Animated walkthrough of the real Legacy Atlas interface using the fictional Vale sample](docs/atlas-demo.gif)
+
+*Actual browser captures. The sample is fictional; the application does not contain anyone's real family records.*
 
 ## Try it locally
 
@@ -20,6 +24,22 @@ Open `Legacy-Atlas-offline.html` in a browser and select **Explore the family at
 1. Select Arthur Vale. In **Story** or **Sources**, compare the birth year given by the city directory (1924) with the one given by the marriage register (1926). Each button opens the cited quotation and locator.
 2. Search for either year. Both lead to Arthur. The timeline groups the alternatives into one birth event, sorted by the earlier candidate.
 3. Export the sample as JSON. Arthur’s birth field is null and `conflictingClaims` preserves both alternatives. The app chooses neither year.
+
+## A look inside
+
+![Landing page and family diagram](docs/screenshots/landing.png)
+
+| Explore people and generations | Trace lineage across time |
+| --- | --- |
+| ![Interactive ancestry wheel and selected person](docs/screenshots/ancestry.png) | ![Lineage ribbons](docs/screenshots/ribbons.png) |
+| **Timeline** | **Source library** |
+| ![Timeline view](docs/screenshots/timeline.png) | ![Source library](docs/screenshots/records.png) |
+| **Places** | **Family story** |
+| ![Places view](docs/screenshots/places.png) | ![Family story overview](docs/screenshots/story.png) |
+
+### Compare conflicting evidence
+
+![Evidence comparison with actual fictional source citation](docs/screenshots/evidence.png)
 
 ## What the evidence example does
 

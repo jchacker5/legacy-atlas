@@ -19,7 +19,7 @@ The starting point was the fictional Atlas v2 demo. All five static file digests
 | `tests/review.test.mjs`, `tests/preview.test.mjs` | Local comparison and offline preview checks with invented data. |
 | `package.json`, `.gitignore`, `README.md`, `PROVENANCE.md` | New project packaging, instructions and inventory. |
 | `LICENSE` | MIT license with project attribution. |
-| `docs/atlas-demo.gif` | Actual Chromium screenshots of the fictional sample; no external records or personal data. |
+| `docs/atlas-demo.gif`, `docs/screenshots/*.png` | Actual Chromium screenshots of the fictional sample; no external records or personal data. |
 | `CONTRIBUTING.md` | Contribution instructions and privacy guardrails. |
 
 No third-party libraries, binaries, font files, external records or downloaded media are included. This release is licensed under the [MIT License](LICENSE).
